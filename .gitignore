@@ -1,0 +1,10 @@
+# Ignorar carpetas data/ y archivos binarios de bases de datos (.db)
+# (Tal y como indica la estructura de entrega en GitHub)
+data/
+**/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos del sistema (macOS)
+.DS_Store
