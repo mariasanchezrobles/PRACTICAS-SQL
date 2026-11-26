@@ -945,3 +945,50 @@ Los únicos identificadores reales que tiene esta sesión en tu ordenador son:
 
 [USUARIO #22] (2026-11-26T19:37:32Z)
 si hazlo, actualizalo y luego vuelve a ponerme el codigo para subirlo a github y borrar el que acabo de subir de antes de USO_IA
+
+[ASISTENTE IA #21] (2026-11-26T19:40:19Z)
+He hecho las dos cosas y dejado el commit corregido en local (`716bcc0`) sustituyendo al commit anterior de `USO_IA.md`:
+
+1. **Exportación de la conversación:** creado [conversacion_IA.txt](file:///Users/maria_srh/practica-SQL/Entrega1/conversacion_IA.txt) con el historial completo y legible de la sesión (22 mensajes de usuario y 20 respuestas de IA).
+2. **Actualización de [USO_IA.md](file:///Users/maria_srh/practica-SQL/Entrega1/USO_IA.md):** sustituido el marcador por el ID real de la sesión (`fda91bb8-faf1-4bfd-bfdc-fe1ed35bc902`), la referencia a `conversacion_IA.txt` y la explicación de que es una sesión local en VS Code sin URL web pública.
+
+---
+
+### Comando para subirlo y reemplazar en GitHub el anterior `USO_IA.md`
+
+Ejecuta esto en la terminal de VS Code:
+
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+git push --force-with-lease
+```
+
+Al usar `--force-with-lease`, GitHub sustituirá directamente tu subida anterior (`460922e`, la que tenía el texto sin enlace) por la nueva versión limpia (`716bcc0`) sin dejar rastros viejos en el historial.
+
+----------------------------------------------------------------------
+
+[USUARIO #23] (2026-11-26T19:48:16Z)
+quiero que de todos los ejercicios de cada practica, me quites las anotaciones que has puesto antes de resolver el ejercicio. quitame de cada ejercicio las notas del principio y deja solo el ejercicio resuelto. cuando termines de cambiarlo en vs code, vuelveme a poner el codigo para subir el cambio a github
+
+[ASISTENTE IA #22] (2026-11-26T19:48:54Z)
+He eliminado todos los comentarios y anotaciones de cabecera de los **21 archivos de ejercicios** (`practica1/src/1.sql`–`5.sql`, `practica2/src/1.sql`–`10.sql` y `practica3/src/1.sql`–`6.sql`), dejando únicamente el código SQL resuelto de cada ejercicio.
+
+### Verificación
+- **SQLite (`sqlite3`):** Comprobados de nuevo los 21 archivos limpios desde cero; todos se ejecutan sin errores y devuelven exactamente los mismos resultados.
+- **Git:** Commit creado en local (`34b424f`: 21 archivos modificados, 674 líneas de comentarios eliminadas) sobre `origin/main` (`716bcc0`).
+
+---
+
+### Código para subir el cambio a GitHub
+
+Ejecuta esto en la terminal de VS Code:
+
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+git push
+```
+
+----------------------------------------------------------------------
+
+[USUARIO #24] (2026-11-26T19:51:55Z)
+ademas, quiero que el md de uso de la ia, me lo dividas en 3, uno para cada practica (1, 2, 3) respondiendo a este prompt. De esos 3 md, metas cada uno en su correspondiente carpeta de docs de cada practica. cuando lo hagas, dame el codigo para subirlo a github
