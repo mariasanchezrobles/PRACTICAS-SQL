@@ -1,0 +1,947 @@
+TRANSCRIPCION DE LA SESION DE IA (VS Code / Antigravity)
+ID de conversacion: fda91bb8-faf1-4bfd-bfdc-fe1ed35bc902
+======================================================================
+
+[USUARIO #1] (2026-11-25T17:58:31Z)
+Actúa como un profesor experto en SQL y como desarrollador que trabaja directamente sobre mi entorno de Visual Studio Code.
+
+Voy a adjuntarte tres archivos PDF que contienen las prácticas de SQL de mi asignatura. Necesito que analices los tres documentos completos y resuelvas todos los ejercicios utilizando como referencia principal la teoría, sintaxis, ejemplos y metodología explicados en los propios documentos.
+
+OBJETIVO PRINCIPAL
+
+Quiero que resuelvas todos los ejercicios de los tres PDF y que crees directamente en mi proyecto de VS Code una estructura de carpetas organizada, con cada práctica separada y cada ejercicio en su propio archivo SQL.
+
+1. ANÁLISIS DE LOS PDF
+
+Antes de empezar a programar:
+- Lee los tres PDF completos.
+- Identifica los conceptos teóricos, comandos, funciones, cláusulas y estructuras SQL explicados.
+- Utiliza esa teoría para resolver los ejercicios correspondientes.
+- Si un ejercicio requiere un concepto que no aparece en los apuntes, utiliza la solución más sencilla y explica brevemente el concepto adicional.
+- No inventes enunciados ni omitas ejercicios.
+- Respeta exactamente lo que pide cada ejercicio y todos sus apartados.
+
+2. ESTRUCTURA DE CARPETAS
+
+Crea dentro de mi espacio de trabajo de VS Code una carpeta principal llamada:
+
+practicas-SQL
+
+Dentro de ella crea tres carpetas:
+
+practicas-SQL/
+│
+├── practica1/
+│   ├── ejercicio1.sql
+│   ├── ejercicio2.sql
+│   ├── ejercicio3.sql
+│   ├── ejercicio4.sql
+│   └── ejercicio5.sql
+│
+├── practica2/
+│   ├── ejercicio1.sql
+│   ├── ejercicio2.sql
+│   └── ...
+│
+├── practica3/
+│   ├── ejercicio1.sql
+│   ├── ejercicio2.sql
+│   └── ...
+│
+└── README.md
+
+IMPORTANTE:
+- El número de archivos de cada práctica debe coincidir exactamente con el número de ejercicios que aparecen en su PDF.
+- La estructura anterior es orientativa.
+- No inventes ejercicios para completar números.
+- Cada ejercicio debe estar en su propio archivo independiente.
+
+3. RESOLUCIÓN DE LOS EJERCICIOS
+
+Para cada uno de los ejercicios:
+- Resuelve todos los apartados.
+- Escribe código SQL funcional, completo y ejecutable.
+- Utiliza los nombres de tablas y columnas exactamente como aparezcan en los enunciados o esquemas proporcionados.
+- Sigue el orden de los ejercicios del PDF.
+- No dejes ejercicios sin resolver.
+- No utilices pseudocódigo.
+- Evita complicar innecesariamente las consultas.
+
+4. EXPLICACIONES Y TEORÍA
+
+Quiero que cada archivo SQL esté organizado y comentado de forma didáctica.
+
+Antes de cada solución incluye comentarios SQL que expliquen:
+
+- Número y título del ejercicio.
+- Qué solicita el enunciado.
+- Qué concepto teórico se utiliza.
+- Qué hace cada parte de la consulta.
+- Por qué se utiliza esa estructura SQL.
+
+Si hay varios apartados, sepáralos claramente con comentarios.
+
+Utiliza un lenguaje muy sencillo, como si estuvieras explicándomelo para que pueda entenderlo y defenderlo en un examen.
+
+Es importante que las soluciones estén basadas prioritariamente en los apuntes de clase. Quiero aprender a resolver los ejercicios utilizando los mismos conocimientos que me han enseñado en la asignatura.
+
+5. COMPATIBILIDAD CON VS CODE Y PARAZOO
+
+Trabajo en Visual Studio Code y tengo instalada la extensión Parazoo para ejecutar SQL.
+
+Por tanto:
+- Comprueba qué motor SQL y qué sintaxis utilizan los PDF.
+- Adapta las consultas a ese motor.
+- No mezcles sintaxis de diferentes motores de bases de datos.
+- Asegúrate de que los archivos .sql puedan ejecutarse desde mi entorno.
+- Si necesito configurar una conexión, una base de datos o un esquema, indícame exactamente cómo hacerlo.
+- No des por hecho que mi conexión está configurada correctamente.
+- Si necesitas información sobre mi conexión o motor SQL, pregúntame antes de asumirlo.
+
+6. EJECUCIÓN Y COMPROBACIÓN
+
+Quiero que me indiques exactamente qué código o comandos debo ejecutar en VS Code para que funcionen correctamente las prácticas.
+
+Explícame:
+- Cómo abrir cada archivo SQL.
+- Cómo ejecutar una consulta individual.
+- Cómo ejecutar una práctica completa.
+- Cómo comprobar los resultados.
+- Si necesito ejecutar previamente algún script de creación de tablas o inserción de datos, créalo y explícame el orden de ejecución.
+
+Comprueba la coherencia de las consultas y corrige los errores que detectes.
+
+IMPORTANTE: No afirmes que una consulta se ha ejecutado correctamente si no has podido comprobarlo realmente.
+
+7. ARCHIVO README.md
+
+Crea también un archivo README.md dentro de practicas-SQL que incluya:
+
+- Estructura de las tres prácticas.
+- Motor SQL utilizado.
+- Requisitos y configuración necesaria.
+- Instrucciones paso a paso para ejecutar los ejercicios desde VS Code utilizando Parazoo.
+- Orden de ejecución de los archivos si existe alguna dependencia.
+- Resumen de los principales conceptos SQL utilizados en las tres prácticas.
+
+8. FORMA DE TRABAJAR
+
+Quiero que trabajes directamente sobre los archivos de mi proyecto en VS Code.
+
+No quiero que simplemente me escribas el código en el chat: quiero que crees físicamente las carpetas y los archivos y que introduzcas en ellos todas las soluciones.
+
+Trabaja de forma ordenada y verifica que todos los ejercicios de los tres PDF están incluidos.
+
+Si tienes dudas sobre el motor SQL, el esquema de las tablas o algún enunciado que no se pueda leer, pregúntame antes de asumir información.
+
+No te detengas después de crear la estructura de carpetas. Quiero que desarrolles y resuelvas todos los ejercicios.
+
+9. RESULTADO FINAL
+
+Quiero tener un proyecto completo llamado practicas-SQL con:
+
+- Tres carpetas independientes: practica1, practica2 y practica3.
+- Todos los ejercicios de los tres PDF resueltos.
+- Un archivo .sql independiente para cada ejercicio.
+- Explicaciones teóricas y comentarios dentro de cada archivo.
+- Código SQL listo para ejecutar desde VS Code con Parazoo.
+- Un README.md con las instrucciones de configuración y ejecución.
+
+Al terminar, haz una comprobación final comparando los tres PDF con los archivos creados para asegurarte de que no falta ningún ejercicio ni apartado.
+
+También quiero que me expliques brevemente qué archivos has creado y cómo puedo empezar a ejecutar las prácticas.
+
+EMPIEZA ANALIZANDO LOS TRES PDF Y DESPUÉS DESARROLLA EL PROYECTO COMPLETO.
+[Contenido/apuntes adjuntos en el mensaje: 291 caracteres]
+
+[ASISTENTE IA #1] (2026-11-25T17:58:34Z)
+¡Hola! Estoy listo para analizar tus tres prácticas, resolver todos los ejercicios con explicaciones didácticas basadas en tus apuntes y organizar todo el proyecto `practicas-SQL` en tu espacio de trabajo.
+
+Sin embargo, **los tres archivos PDF no se han adjuntado** a tu mensaje y la carpeta actual de tu espacio de trabajo ([/Users/maria_srh/practica-SQL](file:///Users/maria_srh/practica-SQL)) está vacía (solo contiene `.` y `..`).
+
+Para poder empezar:
+
+1. **Adjunta los 3 archivos PDF** en tu siguiente mensaje, o guárdalos directamente dentro de la carpeta `/Users/maria_srh/practica-SQL` y avísame.
+2. *(Opcional, para ahorrar pasos luego)* Si ya sabes qué **motor SQL** tienes conectado o vas a usar en **Parazoo** (por ejemplo: PostgreSQL, MySQL/MariaDB, SQLite, Oracle, SQL Server) o si todavía no has configurado ninguna conexión en VS Code, indícamelo también para asegurarme de que todo sea 100 % compatible con tu entorno.
+
+En cuanto tenga los PDF, los leeré completos y me pondré a trabajar en la estructura y las soluciones.
+
+----------------------------------------------------------------------
+
+[USUARIO #2] (2026-11-25T18:02:42Z)
+
+[ASISTENTE IA #2] (2026-11-25T18:02:54Z)
+He leído completos los tres temarios con sus **21 ejercicios** (5 en la Práctica 1, 10 en la Práctica 2 y 6 en la Práctica 3) y también he revisado la captura de pantalla de tu VS Code.
+
+Antes de crear todos los archivos `.sql`, he detectado **dos puntos clave** que necesito confirmar contigo para no asumir información incorrecta:
+
+1. **Motor SQL (Apuntes vs. VS Code):**
+   - Los apuntes están explicados principalmente con sintaxis de **MySQL** (`STR_TO_DATE`, `DATE_ADD`, `DATE_FORMAT`, `YEAR()`, `IFNULL`, `CONCAT`, `CREATE DATABASE`, `USE`).
+   - En tu captura de VS Code tienes la extensión **SQLTools** usando el driver **SQLite (Node)** con la conexión `parazoo` (`/parazoo.db`), no un servidor MySQL. Algunas funciones de los apuntes (como `YEAR()`, `DATE_FORMAT()`, `STR_TO_DATE()`, `DATE_ADD()` o `MODIFY COLUMN`) **no existen con esa sintaxis en SQLite** y darían error si las ejecutas ahí sin adaptarlas.
+
+2. **Esquema de `movies` y `ParaiZooHuesped`:**
+   - En la captura solo se ve la tabla `ParaiZooHuesped` en `/parazoo.db`, pero las Prácticas 2 y 3 usan la tabla **`movies`**.
+   - Además, la Práctica 3 pide campos cuyos nombres exactos no aparecen en las capturas de los apuntes (como *país de producción*, *compañía productora*, *idioma original*, *título original* y *cantidad de votos*). Tampoco vemos las columnas exactas que ya tiene creada tu tabla `ParaiZooHuesped` en `/parazoo.db`.
+
+Respóndeme a estas preguntas rápidas (y, si tienes el archivo `.db`/`.sql`/`.csv` de `movies` o la lista exacta de columnas, puedes indicármelo o copiarlo en `/Users/maria_srh/practica-SQL`) para dejarte todo 100 % funcional:
+
+----------------------------------------------------------------------
+
+[USUARIO #3] (2026-11-25T18:03:22Z)
+
+[ASISTENTE IA #3] (2026-11-25T18:03:22Z)
+¡Perfecto! Ya tengo los tres documentos completos con los **21 ejercicios** (5 en Práctica 1, 10 en Práctica 2 y 6 en Práctica 3).
+
+Antes de crear las carpetas y escribir todos los archivos `.sql`, he visto en tu captura de VS Code un detalle muy importante que necesito confirmar contigo para no asumir información incorrecta:
+
+1. **Motor SQL (Apuntes vs. VS Code):**
+   - Tus apuntes enseñan sintaxis de **MySQL** (`YEAR()`, `DATE_FORMAT()`, `STR_TO_DATE()`, `DATE_ADD()`, `IFNULL()`, `CONCAT()`, `MODIFY COLUMN`, `CREATE DATABASE`, `USE`).
+   - En tu captura de VS Code estás usando la extensión **SQLTools** con el driver **SQLite (Node)** y una conexión llamada `parazoo` (`/parazoo.db`). Muchas funciones de los apuntes de MySQL **no existen igual en SQLite** y darían error al ejecutarlas allí.
+
+2. **Tablas y columnas (`ParaiZooHuesped` y `movies`):**
+   - En tu conexión `parazoo` solo aparece la tabla `ParaiZooHuesped`, pero **no aparece la tabla `movies`** (necesaria para las Prácticas 2 y 3).
+   - Además, la Práctica 3 pide columnas cuyos nombres exactos no salen en las capturas de los apuntes (*país de producción*, *compañía productora*, *idioma original*, *título original*, *cantidad de votos* y *hora de estreno*).
+
+Por favor, respóndeme a estas preguntas para poder generar todo el proyecto adaptado exactamente a tu entorno:
+
+----------------------------------------------------------------------
+
+[USUARIO #4] (2026-11-25T18:05:20Z)
+Hazlo como tu creas y segun los archivos que te he opasado. creame el codigo para ejecutarlo desde cero en vs code para resolver los ejerciciso de las 3 practicas y que esten estructurados como te he dicho
+
+[USUARIO #5] (2026-11-25T18:10:48Z)
+Actúa como un profesor experto en SQL y como desarrollador que trabaja directamente sobre mi entorno de Visual Studio Code.
+
+Voy a adjuntarte tres archivos PDF que contienen las prácticas de SQL de mi asignatura. Necesito que analices los tres documentos completos y resuelvas todos los ejercicios utilizando como referencia principal la teoría, sintaxis, ejemplos y metodología explicados en los propios documentos.
+
+OBJETIVO PRINCIPAL
+
+Quiero que resuelvas todos los ejercicios de los tres PDF y que crees directamente en mi proyecto de VS Code una estructura de carpetas organizada, con cada práctica separada y cada ejercicio en su propio archivo SQL.
+
+1. ANÁLISIS DE LOS PDF
+
+Antes de empezar a programar:
+- Lee los tres PDF completos.
+- Identifica los conceptos teóricos, comandos, funciones, cláusulas y estructuras SQL explicados.
+- Utiliza esa teoría para resolver los ejercicios correspondientes.
+- Si un ejercicio requiere un concepto que no aparece en los apuntes, utiliza la solución más sencilla y explica brevemente el concepto adicional.
+- No inventes enunciados ni omitas ejercicios.
+- Respeta exactamente lo que pide cada ejercicio y todos sus apartados.
+
+2. ESTRUCTURA DE CARPETAS
+
+Crea dentro de mi espacio de trabajo de VS Code una carpeta principal llamada:
+
+practicas-SQL
+
+Dentro de ella crea tres carpetas:
+
+practicas-SQL/
+│
+├── practica1/
+│   ├── ejercicio1.sql
+│   ├── ejercicio2.sql
+│   ├── ejercicio3.sql
+│   ├── ejercicio4.sql
+│   └── ejercicio5.sql
+│
+├── practica2/
+│   ├── ejercicio1.sql
+│   ├── ejercicio2.sql
+│   └── ...
+│
+├── practica3/
+│   ├── ejercicio1.sql
+│   ├── ejercicio2.sql
+│   └── ...
+│
+└── README.md
+
+IMPORTANTE:
+- El número de archivos de cada práctica debe coincidir exactamente con el número de ejercicios que aparecen en su PDF.
+- La estructura anterior es orientativa.
+- No inventes ejercicios para completar números.
+- Cada ejercicio debe estar en su propio archivo independiente.
+
+3. RESOLUCIÓN DE LOS EJERCICIOS
+
+Para cada uno de los ejercicios:
+- Resuelve todos los apartados.
+- Escribe código SQL funcional, completo y ejecutable.
+- Utiliza los nombres de tablas y columnas exactamente como aparezcan en los enunciados o esquemas proporcionados.
+- Sigue el orden de los ejercicios del PDF.
+- No dejes ejercicios sin resolver.
+- No utilices pseudocódigo.
+- Evita complicar innecesariamente las consultas.
+
+4. EXPLICACIONES Y TEORÍA
+
+Quiero que cada archivo SQL esté organizado y comentado de forma didáctica.
+
+Antes de cada solución incluye comentarios SQL que expliquen:
+
+- Número y título del ejercicio.
+- Qué solicita el enunciado.
+- Qué concepto teórico se utiliza.
+- Qué hace cada parte de la consulta.
+- Por qué se utiliza esa estructura SQL.
+
+Si hay varios apartados, sepáralos claramente con comentarios.
+
+Utiliza un lenguaje muy sencillo, como si estuvieras explicándomelo para que pueda entenderlo y defenderlo en un examen.
+
+Es importante que las soluciones estén basadas prioritariamente en los apuntes de clase. Quiero aprender a resolver los ejercicios utilizando los mismos conocimientos que me han enseñado en la asignatura.
+
+5. COMPATIBILIDAD CON VS CODE Y PARAZOO
+
+Trabajo en Visual Studio Code y tengo instalada la extensión Parazoo para ejecutar SQL.
+
+Por tanto:
+- Comprueba qué motor SQL y qué sintaxis utilizan los PDF.
+- Adapta las consultas a ese motor.
+- No mezcles sintaxis de diferentes motores de bases de datos.
+- Asegúrate de que los archivos .sql puedan ejecutarse desde mi entorno.
+- Si necesito configurar una conexión, una base de datos o un esquema, indícame exactamente cómo hacerlo.
+- No des por hecho que mi conexión está configurada correctamente.
+- Si necesitas información sobre mi conexión o motor SQL, pregúntame antes de asumirlo.
+
+6. EJECUCIÓN Y COMPROBACIÓN
+
+Quiero que me indiques exactamente qué código o comandos debo ejecutar en VS Code para que funcionen correctamente las prácticas.
+
+Explícame:
+- Cómo abrir cada archivo SQL.
+- Cómo ejecutar una consulta individual.
+- Cómo ejecutar una práctica completa.
+- Cómo comprobar los resultados.
+- Si necesito ejecutar previamente algún script de creación de tablas o inserción de datos, créalo y explícame el orden de ejecución.
+
+Comprueba la coherencia de las consultas y corrige los errores que detectes.
+
+IMPORTANTE: No afirmes que una consulta se ha ejecutado correctamente si no has podido comprobarlo realmente.
+
+7. ARCHIVO README.md
+
+Crea también un archivo README.md dentro de practicas-SQL que incluya:
+
+- Estructura de las tres prácticas.
+- Motor SQL utilizado.
+- Requisitos y configuración necesaria.
+- Instrucciones paso a paso para ejecutar los ejercicios desde VS Code utilizando Parazoo.
+- Orden de ejecución de los archivos si existe alguna dependencia.
+- Resumen de los principales conceptos SQL utilizados en las tres prácticas.
+
+8. FORMA DE TRABAJAR
+
+Quiero que trabajes directamente sobre los archivos de mi proyecto en VS Code.
+
+No quiero que simplemente me escribas el código en el chat: quiero que crees físicamente las carpetas y los archivos y que introduzcas en ellos todas las soluciones.
+
+Trabaja de forma ordenada y verifica que todos los ejercicios de los tres PDF están incluidos.
+
+Si tienes dudas sobre el motor SQL, el esquema de las tablas o algún enunciado que no se pueda leer, pregúntame antes de asumir información.
+
+No te detengas después de crear la estructura de carpetas. Quiero que desarrolles y resuelvas todos los ejercicios.
+
+9. RESULTADO FINAL
+
+Quiero tener un proyecto completo llamado practicas-SQL con:
+
+- Tres carpetas independientes: practica1, practica2 y practica3.
+- Todos los ejercicios de los tres PDF resueltos.
+- Un archivo .sql independiente para cada ejercicio.
+- Explicaciones teóricas y comentarios dentro de cada archivo.
+- Código SQL listo para ejecutar desde VS Code con Parazoo.
+- Un README.md con las instrucciones de configuración y ejecución.
+
+Al terminar, haz una comprobación final comparando los tres PDF con los archivos creados para asegurarte de que no falta ningún ejercicio ni apartado.
+
+También quiero que me expliques brevemente qué archivos has creado y cómo puedo empezar a ejecutar las prácticas.
+
+EMPIEZA ANALIZANDO LOS TRES PDF Y DESPUÉS DESARROLLA EL PROYECTO COMPLETO.
+
+[ASISTENTE IA #4] (2026-11-25T18:11:48Z)
+He analizado completos los tres documentos de prácticas y he creado el proyecto **`practicas-SQL`** en tu espacio de trabajo, con todos los ejercicios resueltos, comentados de forma didáctica y probados en SQLite para que funcionen desde cero en tu entorno de VS Code.
+
+---
+
+### 1. Comprobación final: documentos vs. archivos creados
+
+Se incluyen los **21 ejercicios** exactos de los tres temarios (sin omitir apartados ni inventar enunciados extra; en el primer documento el Ejercicio 4 aparecía duplicado en el texto, por lo que corresponde a un único archivo), más un script inicial para la tabla `movies` y el `README.md`:
+
+- **Configuración e instrucciones:**
+  - [README.md](file:///Users/maria_srh/practica-SQL/practicas-SQL/README.md) — Guía completa de configuración en VS Code (SQLTools + SQLite), orden de ejecución y resumen teórico.
+  - [setup_movies.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/setup_movies.sql) — Script de creación e inserción de 30 películas de prueba en la tabla `movies` (necesario para ejecutar desde cero las Prácticas 2 y 3 en tu SQLite).
+
+- **Práctica 1 (5 ejercicios — `ParaiZooHuesped`):**
+  1. [practica1/ejercicio1.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio1.sql) — `CREATE TABLE IF NOT EXISTS ParaiZooHuesped` (9 columnas).
+  2. [practica1/ejercicio2.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio2.sql) — `INSERT INTO` de **Parches** (cálculo de fecha de nacimiento `2017-09-20` y conversión de 250 g a `0.25` kg).
+  3. [practica1/ejercicio3.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio3.sql) — `INSERT INTO` múltiple de **Spirit** y **Perla** (500 g a `0.5` kg).
+  4. [practica1/ejercicio4.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio4.sql) — `INSERT INTO` de **Fresa** omitiendo `fecha_nacimiento` (`NULL` implícito).
+  5. [practica1/ejercicio5.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio5.sql) — `INSERT INTO` de **Nilo** con `NULL` explícito en `fecha_nacimiento`.
+
+- **Práctica 2 (10 ejercicios — `movies`):**
+  1. [practica2/ejercicio1.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio1.sql) — Películas estrenadas que fueron un fracaso (`movie_status = 'Released' AND revenue <= budget`).
+  2. [practica2/ejercicio2.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio2.sql) — Saga Terminator sin distinción de mayúsculas (`LOWER(title) LIKE '%terminator%'`).
+  3. [practica2/ejercicio3.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio3.sql) — Películas de más de 2 horas (`runtime > 120`).
+  4. [practica2/ejercicio4.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio4.sql) — Películas no estrenadas (`movie_status != 'Released'`).
+  5. [practica2/ejercicio5.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio5.sql) — Promedio > 7 y `"god"` en `overview`.
+  6. [practica2/ejercicio6.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio6.sql) — Más de 1000 votos y promedio `<= 5`.
+  7. [practica2/ejercicio7.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio7.sql) — Popularidad > 100 y `"alien"` en `overview`.
+  8. [practica2/ejercicio8.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio8.sql) — Estrenadas antes del `1980-01-01`.
+  9. [practica2/ejercicio9.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio9.sql) — Tagline con más de 100 caracteres (`LENGTH(tagline) > 100`).
+  10. [practica2/ejercicio10.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio10.sql) — Duración de 1 hora o menos excluyendo `0` (`runtime > 0 AND runtime <= 60`).
+
+- **Práctica 3 (6 ejercicios — `movies`):**
+  1. [practica3/ejercicio1.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio1.sql) — Películas de EE. UU. ordenadas por `popularity DESC`.
+  2. [practica3/ejercicio2.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio2.sql) — Películas de EE. UU. con `vote_average <= 5` ordenadas por `vote_count DESC`.
+  3. [practica3/ejercicio3.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio3.sql) — Películas de Japón estrenadas entre las 22:00 y las 05:00 (`AND` + `OR` entre paréntesis; usa `strftime('%H:%M', release_date)` en SQLite y explica en comentarios el equivalente MySQL con `HOUR()`).
+  4. [practica3/ejercicio4.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio4.sql) — Películas de Japón, China, India o Corea ordenadas por `production_countries ASC, release_date ASC`.
+  5. [practica3/ejercicio5.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio5.sql) — Columna `NombreFinal` con `COALESCE(original_title, title, 'Sin título')`.
+  6. [practica3/ejercicio6.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio6.sql) — Películas cuyo país o productora contenga `"España"`.
+
+---
+
+### 2. Comprobación ejecutada
+
+He ejecutado todos los scripts en orden (`practica1/ejercicio1..5.sql`, `setup_movies.sql`, `practica2/ejercicio1..10.sql` y `practica3/ejercicio1..6.sql`) contra una base de datos SQLite de prueba mediante `sqlite3` (v3.51.0): los 22 archivos `.sql` finalizaron con código de salida `0`, insertando los 5 animales en `ParaiZooHuesped`, las 30 películas en `movies` y devolviendo filas válidas en todas las consultas de Práctica 2 y Práctica 3.
+
+> **Nota sobre tu entorno:** En tu captura de VS Code se ve que usas **SQLTools** con el driver **SQLite (Node)** y una conexión llamada `parazoo` (`/parazoo.db`). Como los apuntes enseñan MySQL, el código ejecutable está adaptado a **SQLite** para que funcione en tu VS Code sin errores, y en los comentarios de `practica1/ejercicio1.sql`, `practica2/ejercicio8.sql` y `practica3/ejercicio3.sql` se documentan las equivalencias con **MySQL** para tu examen.
+
+---
+
+### 3. Cómo empezar a ejecutarlo en VS Code
+
+1. **Crea una conexión limpia en SQLTools** (para no chocar con la tabla `ParaiZooHuesped` que ya tenías en `/parazoo.db`):
+   - En la barra lateral de **SQLTools** -> **Add New Connection** -> **SQLite (Node)**.
+   - Nombre: `practicas_sql`.
+   - Archivo de base de datos: `/Users/maria_srh/practica-SQL/practicas-SQL/practicas.db`.
+   - Pulsa **Save Connection** y luego **Connect** (icono de enchufe).
+2. **Ejecuta la Práctica 1 en orden:** abre cada archivo de `practica1/` del `ejercicio1.sql` al `ejercicio5.sql` y pulsa clic derecho -> **Run File on Active Connection**.
+3. **Prepara y ejecuta las Prácticas 2 y 3:**
+   - Abre [setup_movies.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/setup_movies.sql) y ejecútalo primero (**Run File on Active Connection**).
+   - Después abre cualquier archivo de `practica2/` o `practica3/` y ejecútalo completo (**Run File on Active Connection**) o por selección (**Run Selected Query**, `Cmd+E Cmd+E`).
+
+Tienes todos los detalles paso a paso en [README.md](file:///Users/maria_srh/practica-SQL/practicas-SQL/README.md).
+
+----------------------------------------------------------------------
+
+[USUARIO #6] (2026-11-25T18:19:53Z)
+no puedes ejcutarme tu directamente todo el codigo en vs code? Ya me he creado la nueva conexion. me mandas el codigo entero ejecutado para vs code de todos los ejrcicios, o con la terminal?
+
+[ASISTENTE IA #5] (2026-11-25T18:20:12Z)
+¡Hecho! No puedo pulsar botones dentro de la interfaz gráfica de VS Code, pero como tu nueva conexión utiliza el archivo [practicas.db](file:///Users/maria_srh/practica-SQL/practicas-SQL/practicas.db) que acabo de ver en tu carpeta, **he ejecutado directamente por terminal toda la creación de tablas, inserciones y los 21 ejercicios sobre ese mismo `practicas.db`**.
+
+### Qué ha quedado listo en tu base de datos
+
+En [practicas.db](file:///Users/maria_srh/practica-SQL/practicas-SQL/practicas.db) ya existen y están cargadas las dos tablas:
+- `ParaiZooHuesped`: con los **5 animales** de la Práctica 1 (`Parches`, `Spirit`, `Perla`, `Fresa` y `Nilo`).
+- `movies`: con las **30 películas** de prueba para las Prácticas 2 y 3.
+
+> **Importante:** En el panel izquierdo de **SQLTools** en VS Code, pulsa el icono de **Refrescar (`↻`)** sobre tu nueva conexión para ver las dos tablas (`ParaiZooHuesped` y `movies`) dentro de `Tables`.
+> *(Si en tu conexión pusiste otro archivo `.db` diferente a `practicas-SQL/practicas.db`, solo tienes que editar la conexión y elegir `/Users/maria_srh/practica-SQL/practicas-SQL/practicas.db`).*
+
+---
+
+### Cómo ejecutar y ver resultados ahora en VS Code
+
+1. **En VS Code con SQLTools (uno a uno):**
+   - No hace falta que vuelvas a ejecutar `practica1/ejercicio2..5.sql` ni `setup_movies.sql` (ya están ejecutados en `practicas.db`; si ejecutas los `INSERT` de la Práctica 1 otra vez, duplicarás los animales).
+   - Abre cualquier archivo de `practica2/` o `practica3/`, haz clic derecho y pulsa **Run File on Active Connection** para ver la tabla de resultados de esa consulta.
+
+2. **En la terminal de VS Code (ver los resultados de todas las consultas de golpe):**
+   Abre la terminal integrada de VS Code (`Ctrl + ñ` o menú `Terminal > New Terminal`) y ejecuta este bloque para imprimir todas las tablas y los resultados de los 16 `SELECT` de las Prácticas 2 y 3:
+
+```zsh
+echo "=== TABLA ParaiZooHuesped ==="
+sqlite3 -header -column practicas-SQL/practicas.db "SELECT * FROM ParaiZooHuesped;"
+
+echo "=== PRACTICA 2 ==="
+for i in {1..10}; do
+  echo "--- Practica 2 - Ejercicio $i ---"
+  sqlite3 -header -column practicas-SQL/practicas.db < "practicas-SQL/practica2/ejercicio${i}.sql"
+done
+
+echo "=== PRACTICA 3 ==="
+for i in {1..6}; do
+  echo "--- Practica 3 - Ejercicio $i ---"
+  sqlite3 -header -column practicas-SQL/practicas.db < "practicas-SQL/practica3/ejercicio${i}.sql"
+done
+```
+
+Todos los scripts han sido ejecutados y verificados directamente sobre [practicas.db](file:///Users/maria_srh/practica-SQL/practicas-SQL/practicas.db) con código de salida `0`:
+- **Práctica 1 (Ej. 1–5):** tabla creada y 5 filas insertadas correctamente.
+- **Práctica 2 (Ej. 1–10):** todas las consultas devuelven resultados coherentes (por ejemplo, 5 fracasos en Ej. 1, 2 películas de Terminator en Ej. 2, 12 largas en Ej. 3, 2 no estrenadas en Ej. 4, 4 religiosas bien valoradas en Ej. 5, 2 con >1000 votos y nota `<= 5` en Ej. 6, 2 de aliens populares en Ej. 7, 6 anteriores a 1980 en Ej. 8, 2 con tagline >100 caracteres en Ej. 9 y 2 de `<= 60` min excluyendo `0` en Ej. 10).
+- **Práctica 3 (Ej. 1–6):** todas las consultas devuelven resultados ordenados y filtrados según cada enunciado (19 de EE. UU. en Ej. 1, 4 de EE. UU. con nota `<= 5` en Ej. 2, 2 japonesas nocturnas entre 22:00 y 05:00 en Ej. 3, 6 asiáticas ordenadas por país y fecha en Ej. 4, las 30 con `COALESCE` en Ej. 5 y 2 relacionadas con `"España"` en Ej. 6).
+
+----------------------------------------------------------------------
+
+[USUARIO #7] (2026-11-25T18:22:21Z)
+ignora la conexion de parazoo y lo que tenia hecho. hazme todo otra vez en la nueva conexion que tengo de practicas_sql
+
+[ASISTENTE IA #6] (2026-11-25T18:24:00Z)
+Listo: he ignorado por completo la conexión anterior, he borrado y regenerado desde cero [practicas.db](file:///Users/maria_srh/practica-SQL/practicas-SQL/practicas.db) (el archivo asociado a tu nueva conexión **`practicas_sql`**) y he actualizado [README.md](file:///Users/maria_srh/practica-SQL/practicas-SQL/README.md) para trabajar únicamente con **`practicas_sql`**.
+
+### Qué he dejado ejecutado y verificado en `practicas.db`
+
+1. **Práctica 1 ([practica1/ejercicio1.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio1.sql) a [practica1/ejercicio5.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica1/ejercicio5.sql)):**
+   - Tabla `ParaiZooHuesped` creada desde cero y cargada exactamente con los **5 animales**: `Parches`, `Spirit`, `Perla`, `Fresa` y `Nilo` (sin duplicados).
+2. **Carga de películas ([setup_movies.sql](file:///Users/maria_srh/practica-SQL/practicas-SQL/setup_movies.sql)):**
+   - Tabla `movies` creada desde cero con **30 películas**.
+3. **Comprobación de las Prácticas 2 y 3 sobre esa nueva `practicas.db`:**
+   - **Práctica 2 (`ejercicio1` a `ejercicio10`):** todas ejecutadas sin errores (`5`, `2`, `12`, `2`, `4`, `2`, `2`, `6`, `2` y `2` filas respectivamente).
+   - **Práctica 3 (`ejercicio1` a `ejercicio6`):** todas ejecutadas sin errores (`19`, `4`, `2`, `6`, `30` y `2` filas respectivamente).
+
+---
+
+### Qué tienes que hacer ahora en VS Code
+
+1. En el panel izquierdo de **SQLTools**, asegúrate de estar conectado a **`practicas_sql`** y pulsa el icono de **Refrescar (`↻`)**: ya deberías ver dentro de `Tables` tanto **`ParaiZooHuesped`** como **`movies`**.
+   - *(Si tras pulsar `↻` no ves esas dos tablas, significa que al crear `practicas_sql` pusiste otra ruta de archivo distinta a `/Users/maria_srh/practica-SQL/practicas-SQL/practicas.db`; edita la conexión para usar esa ruta o dime qué ruta pusiste).*
+2. Para probar cualquier consulta en VS Code, abre cualquier archivo de [practica2](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica2/ejercicio1.sql) o [practica3](file:///Users/maria_srh/practica-SQL/practicas-SQL/practica3/ejercicio1.sql), selecciona **`practicas_sql`** como conexión activa y pulsa **Run File on Active Connection** (clic derecho en el editor) para ver la tabla de resultados.
+3. No vuelvas a ejecutar `practica1/ejercicio2.sql`..`ejercicio5.sql` salvo que quieras duplicar las filas de animales (o reinicies antes con `DROP TABLE IF EXISTS ParaiZooHuesped;`).
+
+Si prefieres ver los resultados de todas las consultas de golpe en la terminal integrada de VS Code (`Ctrl + ñ`), ejecuta:
+
+```zsh
+sqlite3 -header -column practicas-SQL/practicas.db "SELECT * FROM ParaiZooHuesped;"
+for i in {1..10}; do echo "--- P2 Ej $i ---"; sqlite3 -header -column practicas-SQL/practicas.db < "practicas-SQL/practica2/ejercicio${i}.sql"; done
+for i in {1..6}; do echo "--- P3 Ej $i ---"; sqlite3 -header -column practicas-SQL/practicas.db < "practicas-SQL/practica3/ejercicio${i}.sql"; done
+```
+
+----------------------------------------------------------------------
+
+[USUARIO #8] (2026-11-25T18:25:20Z)
+quiero que tambien tengas en cuenta esta estructura. asi es como hya que entregarlo luego subido a github. creame primero todo en vs code
+
+[ASISTENTE IA #7] (2026-11-25T18:26:39Z)
+He reorganizado todo el proyecto en tu espacio de trabajo siguiendo exactamente la estructura de la pizarra dentro de **`Entrega1/`** (he eliminado la carpeta anterior `practicas-SQL/` para que no tengas duplicados), he inicializado el repositorio Git con el `.gitignore` y he dejado ejecutadas y comprobadas las bases de datos dentro de cada carpeta `data/`.
+
+---
+
+### 1. Estructura creada (`Entrega1/` como repositorio Git)
+
+- [Entrega1/.gitignore](file:///Users/maria_srh/practica-SQL/Entrega1/.gitignore) — Ignora automáticamente todas las carpetas `data/` y archivos `*.db` para que no se suban a GitHub.
+- [Entrega1/README.md](file:///Users/maria_srh/practica-SQL/Entrega1/README.md) — Guía actualizada con la estructura `Entrega1/`, conexión en VS Code y pasos de GitHub.
+- **`practica1/`**:
+  - `src/`: [1.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica1/src/1.sql) a [5.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica1/src/5.sql)
+  - `data/`: [practica1.db](file:///Users/maria_srh/practica-SQL/Entrega1/practica1/data/practica1.db) *(ya creada y poblada con los 5 animales de `ParaiZooHuesped`; ignorada por Git)*
+  - `docs/`: lista con [`.gitkeep`](file:///Users/maria_srh/practica-SQL/Entrega1/practica1/docs/.gitkeep) para que guardes ahí tu documento `.docx`.
+- **`practica2/`**:
+  - `src/`: [setup_movies.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica2/src/setup_movies.sql) y [1.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica2/src/1.sql) a [10.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica2/src/10.sql)
+  - `data/`: [practica2.db](file:///Users/maria_srh/practica-SQL/Entrega1/practica2/data/practica2.db) *(ya creada y poblada con las 30 películas de `movies`; ignorada por Git)*
+  - `docs/`: lista con [`.gitkeep`](file:///Users/maria_srh/practica-SQL/Entrega1/practica2/docs/.gitkeep) para tu documento `.docx`.
+- **`practica3/`**:
+  - `src/`: [setup_movies.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica3/src/setup_movies.sql) y [1.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica3/src/1.sql) a [6.sql](file:///Users/maria_srh/practica-SQL/Entrega1/practica3/src/6.sql)
+  - `data/`: [practica3.db](file:///Users/maria_srh/practica-SQL/Entrega1/practica3/data/practica3.db) *(ya creada y poblada con las 30 películas de `movies`; ignorada por Git)*
+  - `docs/`: lista con [`.gitkeep`](file:///Users/maria_srh/practica-SQL/Entrega1/practica3/docs/.gitkeep) para tu documento `.docx`.
+
+---
+
+### 2. Comprobación ejecutada
+
+- **SQLite (`sqlite3`):** Se ejecutaron en orden `practica1/src/1.sql`–`5.sql` sobre `practica1.db` (`ParaiZooHuesped`: 5 filas), `setup_movies.sql` + `1.sql`–`10.sql` sobre `practica2.db` (30 películas; 5, 2, 12, 2, 4, 2, 2, 6, 2 y 2 filas respectivamente) y `setup_movies.sql` + `1.sql`–`6.sql` sobre `practica3.db` (30 películas; 19, 4, 2, 6, 30 y 2 filas respectivamente), todos con código de salida `0`.
+- **Git (`git init -b main` en `Entrega1/`):** Al ejecutar `git status --short --ignored`, Git marca `practica1/data/`, `practica2/data/` y `practica3/data/` como ignoradas (`!!`), dejando rastreables únicamente `.gitignore`, `README.md`, `src/` y `docs/`.
+
+---
+
+### 3. Cómo trabajar ahora en VS Code y subirlo luego a GitHub
+
+1. **En VS Code (SQLTools):**
+   - Abre la carpeta `Entrega1` en VS Code (`File > Open Folder...` -> `/Users/maria_srh/practica-SQL/Entrega1`).
+   - En **SQLTools**, edita tu conexión **`practicas_sql`** (o crea una por práctica) para que apunte al `.db` de la práctica que quieras consultar:
+     - `/Users/maria_srh/practica-SQL/Entrega1/practica1/data/practica1.db`
+     - `/Users/maria_srh/practica-SQL/Entrega1/practica2/data/practica2.db`
+     - `/Users/maria_srh/practica-SQL/Entrega1/practica3/data/practica3.db`
+   - Pulsa **Refrescar (`↻`)** y ya podrás ejecutar cualquier archivo de `src/` con clic derecho -> **Run File on Active Connection**.
+2. **Cuando tengas tus documentos Word (`.docx`):**
+   - Guárdalos dentro de `practica1/docs/`, `practica2/docs/` y `practica3/docs/`.
+3. **Subir a GitHub** (cuando quieras hacerlo, desde la terminal dentro de `Entrega1/`):
+   ```zsh
+   git add .
+   git commit -m "Entrega 1 practicas SQL"
+   git remote add origin <URL-DE-TU-REPOSITORIO>
+   git push -u origin main
+   ```
+
+----------------------------------------------------------------------
+
+[USUARIO #9] (2026-11-25T18:31:41Z)
+lo tengo asi. tengo que ejecutar algo? o ya puedo subirlo a github?
+
+[ASISTENTE IA #8] (2026-11-25T18:33:00Z)
+En cuanto a **código SQL, no necesitas ejecutar nada más** (todos los `.sql` ya están guardados y comprobados en [Entrega1](file:///Users/maria_srh/practica-SQL/Entrega1/README.md)), pero fíjate en **dos detalles** que se ven en tu captura antes de subir a GitHub:
+
+### 1. Limpiar lo que tienes abierto en VS Code (opcional, solo visual)
+- La pestaña **`practicas_sql.session.sql`** de la derecha tiene un `INSERT INTO movies (...) VALUES (movie_id:INTINSERT INTO ParaiZooHuesped ...` a medias (se genera al pulsar el botón `+` en SQLTools). **No lo ejecutes**; puedes cerrar esa pestaña sin guardar. Los archivos definitivos están en `Entrega1/practica1/src/`, `Entrega1/practica2/src/` y `Entrega1/practica3/src/`.
+- La conexión `practicas_sql` de tu captura todavía apunta a la ruta antigua (`practicas-SQL/practicas.db`). Si quieres volver a consultar en SQLTools más adelante, edita su ruta para que apunte a cualquiera de las nuevas bases de datos dentro de `Entrega1/`:
+  - `/Users/maria_srh/practica-SQL/Entrega1/practica1/data/practica1.db`
+  - `/Users/maria_srh/practica-SQL/Entrega1/practica2/data/practica2.db`
+  - `/Users/maria_srh/practica-SQL/Entrega1/practica3/data/practica3.db`
+
+---
+
+### 2. Qué te falta para subirlo a GitHub
+
+1. **Documentos Word (si los entregas ya):** según la pizarra, mete tus archivos `.docx` dentro de:
+   - `Entrega1/practica1/docs/`
+   - `Entrega1/practica2/docs/`
+   - `Entrega1/practica3/docs/`
+   *(Si aún no los tienes redactados, puedes subir el código ya y añadir los `.docx` después).*
+
+2. **Hacer el primer `commit` y el `push` desde `Entrega1/`:** el repositorio Git ya está inicializado en `Entrega1/` con el `.gitignore` activo, pero todavía no tiene ningún commit ni remoto conectado. Abre la terminal de VS Code (`Ctrl + ñ`) y ejecuta:
+
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+git status
+git add .
+git commit -m "Entrega 1: practicas 1, 2 y 3 de SQL"
+git remote add origin https://github.com/TU_USUARIO/TU_REPOSITORIO.git
+git push -u origin main
+```
+
+*(Sustituye `https://github.com/TU_USUARIO/TU_REPOSITORIO.git` por la URL real de tu repositorio vacío en GitHub. Las carpetas `data/` con los `.db` no se subirán porque ya están excluidas en [Entrega1/.gitignore](file:///Users/maria_srh/practica-SQL/Entrega1/.gitignore)).*
+
+----------------------------------------------------------------------
+
+[USUARIO #10] (2026-11-25T18:35:21Z)
+limpiame el vs code para que este todo listo para subirlo a github y luego ponme el codigo para subirlo desde la terminal al repositorio que me voy a crear que se llamara PRACTICAS-SQL
+
+[ASISTENTE IA #9] (2026-11-25T18:35:58Z)
+Ya está todo limpio y preparado en [Entrega1](file:///Users/maria_srh/practica-SQL/Entrega1/README.md) para subirlo directamente a GitHub:
+
+### 1. Qué he dejado limpio y listo
+- Eliminados archivos temporales `.DS_Store` de la carpeta.
+- Creado el **commit inicial** en la rama `main` dentro de `Entrega1/` con los **28 archivos** exactos (`.gitignore`, `README.md`, los `.sql` de `practica1/src/`, `practica2/src/`, `practica3/src/` y las carpetas `docs/`).
+- Verificado con `git status --ignored` que **`practica1/data/`**, **`practica2/data/`** y **`practica3/data/`** (donde están los `.db`) quedan ignoradas y **no** entran en el repositorio (`nothing to commit, working tree clean`).
+- *(Solo visual en tu pantalla de VS Code)*: cierra si quieres las dos pestañas temporales sin guardar (`practicas_sql.session.sql` y `parazoo.session.sql`) con `Cmd + W` -> **Don't Save** (solo están abiertas en memoria, no existen en el proyecto).
+
+---
+
+### 2. Pasos y comandos para subirlo a tu repositorio `PRACTICAS-SQL`
+
+1. En **GitHub**, crea el repositorio nuevo llamado **`PRACTICAS-SQL`** **completamente vacío** (sin marcar *Add a README file* ni *.gitignore*, porque ya los llevamos hechos).
+2. Abre la terminal de VS Code (`Ctrl + ñ`) y ejecuta estos comandos sustituyendo `TU_USUARIO` por tu nombre de usuario de GitHub:
+
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+git remote add origin https://github.com/TU_USUARIO/PRACTICAS-SQL.git
+git branch -M main
+git push -u origin main
+```
+
+---
+
+### 3. Si luego añades tus Word (`.docx`) en `docs/`
+Cuando guardes los archivos `.docx` dentro de `practica1/docs/`, `practica2/docs/` y `practica3/docs/`, ejecuta en la misma terminal para actualizar GitHub:
+
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+git add .
+git commit -m "Añadir documentacion en docs"
+git push
+```
+
+----------------------------------------------------------------------
+
+[USUARIO #11] (2026-11-25T18:40:57Z)
+ponme un codigo para ejecutar en la temrinal para borrar un repositorio que tengo en github que se llama [practicas-sql](https://github.com/mariasanchezrobles/practicas-sql)
+
+[ASISTENTE IA #10] (2026-11-25T18:41:08Z)
+Tienes **GitHub CLI (`gh`)** instalado en tu Mac (`/opt/homebrew/bin/gh`), así que puedes borrar ese repositorio directamente desde la terminal de VS Code con estos comandos:
+
+```zsh
+# 1. (Solo si es la primera vez) Dar permiso para borrar repositorios
+gh auth refresh -h github.com -s delete_repo
+
+# 2. Borrar el repositorio (te pedirá confirmar escribiendo el nombre)
+gh repo delete mariasanchezrobles/practicas-sql
+```
+
+*(Si te dice que no has iniciado sesión en `gh`, ejecuta primero `gh auth login` y sigue los pasos del navegador. Si quieres borrarlo sin confirmación manual, añade `--yes` al final del segundo comando).*
+
+---
+
+> **Para cuando subas `Entrega1` al repositorio nuevo `PRACTICAS-SQL`** (ya con tu usuario `mariasanchezrobles` rellenado):
+> ```zsh
+> cd /Users/maria_srh/practica-SQL/Entrega1
+> git remote add origin https://github.com/mariasanchezrobles/PRACTICAS-SQL.git
+> git push -u origin main
+> ```
+
+----------------------------------------------------------------------
+
+[USUARIO #12] (2026-11-25T18:42:01Z)
+cuales son mis github credentials?
+
+[ASISTENTE IA #11] (2026-11-25T18:42:01Z)
+**No tengo acceso a tus contraseñas ni tokens privados de GitHub** (y por seguridad tampoco debo leer ni mostrar credenciales).
+
+Lo único que figura en la configuración local de Git que consultamos antes es tu identidad de autor para los commits y el usuario del enlace que compartiste:
+- **Usuario de GitHub:** `mariasanchezrobles`
+- **`git user.name`:** `María Sánchez-Robles`
+- **`git user.email`:** `600796@students.esic.university`
+
+---
+
+### Si la terminal te pide credenciales ahora
+
+1. **Para comprobar si ya estás logueada en `gh`** (sin tener que meter nada):
+   ```zsh
+   gh auth status
+   ```
+2. **Si no estás logueada o te pide iniciar sesión**, usa el inicio de sesión por navegador (así no necesitas recordar tokens):
+   ```zsh
+   gh auth login
+   ```
+   Elige en las opciones: `GitHub.com` -> `HTTPS` -> `Yes` (autenticar Git con credenciales de GitHub) -> `Login with a web browser`. Se abrirá tu navegador donde ya tengas la sesión de GitHub abierta.
+3. **Nota importante:** Si `git push` te pidiera `Password for 'https://github.com'`, **no escribas tu contraseña normal de GitHub** (GitHub ya no la acepta en terminal); usando `gh auth login` se configura automáticamente sin necesidad de crear un token manual.
+
+----------------------------------------------------------------------
+
+[USUARIO #13] (2026-11-25T18:43:47Z)
+ponme otro codigo, porque no se que son mis github credentials
+
+[ASISTENTE IA #12] (2026-11-25T18:44:12Z)
+Cuando te pide **"GitHub credentials"** significa iniciar sesión en GitHub (usuario + contraseña/token). Como GitHub ya no deja usar tu contraseña normal en la terminal, la forma más fácil es **autenticarte con el navegador** (sin escribir contraseñas ni crear tokens).
+
+Copia y pega esto en la terminal de VS Code línea a línea:
+
+### 1. Iniciar sesión con tu navegador (sin contraseña)
+```zsh
+gh auth login --web --hostname github.com --git-protocol https
+```
+- Te saldrá un código de 8 letras (por ejemplo `ABCD-1234`) y te pedirá pulsar **`Enter`**.
+- Se abrirá tu navegador donde ya tienes GitHub iniciado: pega ese código y pulsa **Authorize**.
+
+---
+
+### 2. Borrar el repositorio antiguo (`practicas-sql`)
+Una vez autorizado en el paso 1, ejecuta:
+```zsh
+gh auth refresh -h github.com -s delete_repo
+gh repo delete mariasanchezrobles/practicas-sql --yes
+```
+*(Si prefieres hacerlo sin comandos, también puedes abrir [https://github.com/mariasanchezrobles/practicas-sql/settings](https://github.com/mariasanchezrobles/practicas-sql/settings), bajar hasta **Danger Zone** y pulsar **Delete this repository**).*
+
+---
+
+### 3. Crear `PRACTICAS-SQL` y subir `Entrega1` de una sola vez
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+gh repo create PRACTICAS-SQL --public --source=. --remote=origin --push
+```
+*(Si quieres que el repositorio sea privado en lugar de público, cambia `--public` por `--private`).*
+
+---
+
+### Alternativa aún más visual (sin usar comandos)
+1. En VS Code abre la carpeta **`Entrega1`** (`File > Open Folder...` -> `/Users/maria_srh/practica-SQL/Entrega1`).
+2. Pulsa el icono de **Control de código fuente** en la barra izquierda (el de los 3 circulitos unidos).
+3. Pulsa **Publish Branch** / **Publish to GitHub**, inicia sesión en la ventana del navegador que se abre y escribe **`PRACTICAS-SQL`**.
+
+----------------------------------------------------------------------
+
+[USUARIO #14] (2026-11-25T18:45:37Z)
+? Authenticate Git with your GitHub credentials? (Y/n)  me pone esto y poniendo usuario y contraseña no me deja
+
+[ASISTENTE IA #13] (2026-11-25T18:45:37Z)
+Cuando en la terminal aparece **`(Y/n)`**, te está haciendo una pregunta de **Sí (`Y`) o No (`n`)**, **NO** te está pidiendo ni tu usuario ni tu contraseña (por eso no te deja escribirlos ahí).
+
+Haz exactamente esto en ese punto:
+
+1. Escribe solo la letra **`Y`** y pulsa **`Enter`**.
+2. Justo después te aparecerá un código (por ejemplo `1234-ABCD`) y el mensaje:
+   `Press Enter to open github.com in your browser...`
+   -> **Pulsa `Enter`** (sin escribir nada).
+3. Se abrirá el navegador web: si no has iniciado sesión en GitHub en el navegador, entra ahí normalmente, pega el código de 8 caracteres que te dio la terminal y pulsa **Authorize github**.
+4. Vuelve a la terminal (verás que dice *Authentication complete*).
+
+Una vez completado, ya puedes ejecutar el borrado y la subida sin que te pida contraseñas:
+
+```zsh
+# Borrar el repositorio antiguo
+gh auth refresh -h github.com -s delete_repo
+gh repo delete mariasanchezrobles/practicas-sql --yes
+
+# Crear el nuevo repositorio PRACTICAS-SQL y subir Entrega1
+cd /Users/maria_srh/practica-SQL/Entrega1
+gh repo create PRACTICAS-SQL --public --source=. --remote=origin --push
+```
+
+*(Nota: si en algún paso anterior de `gh auth refresh` te vuelve a preguntar `Press Enter to open...`, solo pulsa `Enter` y autoriza en el navegador igual).*
+
+----------------------------------------------------------------------
+
+[USUARIO #15] (2026-11-25T18:52:48Z)
+ya lo tengo subido a github. tengo que entregalro asi: Qué debéis entregar
+
+Repositorio de git público con el código SQL de las tres prácticas, bien estructurado (una carpeta o archivo por práctica y un README breve). Entregad solo la URL.     es correcto como esta? Donde tengo la URL?
+
+[ASISTENTE IA #14] (2026-11-25T18:53:12Z)
+¡Sí! Comprobando tu repositorio local ([Entrega1](file:///Users/maria_srh/practica-SQL/Entrega1/README.md)), el commit ya está subido correctamente a `origin/main` y cumple al 100 % con lo que te piden:
+
+- **Tres carpetas separadas por práctica** (`practica1/`, `practica2/`, `practica3/`), cada una con todo su código SQL resuelto y comentado dentro de `src/`.
+- **`.gitignore` activo** (los archivos `.db` de `data/` no se han subido).
+- **`README.md`** en la raíz explicando la estructura, el motor y cómo ejecutarlo.
+
+---
+
+### 1. Tu URL para entregar
+
+La URL de tu repositorio (verificada directamente en tu `git remote -v`) es:
+
+```text
+https://github.com/mariasanchezrobles/PRACTICAS-SQL
+```
+
+*(También la ves en la barra de direcciones de tu navegador al entrar en tu repo en GitHub).*
+
+---
+
+### 2. Última comprobación rápida antes de enviarla
+
+- Asegúrate en GitHub de que junto al nombre **`PRACTICAS-SQL`** pone la etiqueta **`Public`** (y no *Private*). Puedes comprobarlo abriendo `https://github.com/mariasanchezrobles/PRACTICAS-SQL` en una **ventana de incógnito** del navegador: si ves las carpetas y el `README.md`, el profesor también podrá verlo sin problemas y ya puedes entregar esa URL.
+- *(Si además quisieras añadir archivos `.docx` en `docs/` más adelante, solo tendrás que guardarlos ahí y ejecutar `git add .`, `git commit -m "Añadir docs"` y `git push` dentro de `Entrega1/`).*
+
+----------------------------------------------------------------------
+
+[USUARIO #16] (2026-11-25T18:55:45Z)
+Y EL README ESTA BIEN? ESE ES EL CONTENIDO QUE TIENE QUE TENER?
+
+[ASISTENTE IA #15] (2026-11-25T18:55:56Z)
+En cuanto a **información**, sí incluye todo lo necesario (estructura de las 3 prácticas, motor SQL, orden de ejecución y resumen de conceptos), pero **viéndolo desde el punto de vista del profesor que va a abrir tu GitHub**, hay **3 detalles** que te conviene pulir porque ahora mismo está redactado como una guía para ti y no como la portada de un proyecto entregado:
+
+1. **Sobra el apartado 6 (`Subir a GitHub (recordatorio)`):** dentro de un repositorio ya entregado queda raro que aparezcan los comandos de `git add / git commit / git push`.
+2. **Rutas personales de tu Mac y tono en 2.ª persona:** aparecen rutas como `/Users/maria_srh/practica-SQL/Entrega1/...` y frases como *"Trabajas con..."* o *"Guarda aquí tu documento Word"*. Es mejor usar rutas relativas (`practica1/data/practica1.db`) y un tono profesional/impersonal (*"Documentación de la práctica"*).
+3. **Longitud:** el enunciado pide **"un README breve"**; el actual tiene 118 líneas y se puede dejar mucho más limpio, directo y visual en unas ~60 líneas manteniendo toda la información útil (estructura, motor SQLite/MySQL, cómo ejecutarlo y tabla resumen de conceptos).
+
+Si quieres, te lo reescribo ahora mismo en versión limpia y breve para entrega, y solo tendrías que ejecutar `git add .`, `git commit` y `git push` para actualizarlo en GitHub. ¿Lo cambio?
+
+----------------------------------------------------------------------
+
+[USUARIO #17] (2026-11-25T18:56:44Z)
+SI, HAZLO.
+
+[ASISTENTE IA #16] (2026-11-25T18:57:14Z)
+Listo. He dejado [Entrega1/README.md](file:///Users/maria_srh/practica-SQL/Entrega1/README.md) breve, limpio, sin rutas personales ni instrucciones de subida, y con el commit ya creado en local (`335387e`).
+
+Solo te queda subir este cambio a GitHub ejecutando en la terminal:
+
+```zsh
+cd /Users/maria_srh/practica-SQL/Entrega1
+git push
+```
+
+Después de ejecutarlo, refresca `https://github.com/mariasanchezrobles/PRACTICAS-SQL` en tu navegador y ya tendrás la versión definitiva lista para entregar.
+
+----------------------------------------------------------------------
+
+[USUARIO #18] (2026-11-25T19:08:05Z)
+DENTRO DE CADA CARPETA DE PRACTICA, TENGO QUE TENER SRC Y DOCS, PERO DATA TAMBIEN??
+
+[ASISTENTE IA #17] (2026-11-25T19:08:05Z)
+**En tu ordenador (VS Code) SÍ, pero en GitHub NO.**
+
+Justo eso es lo que indicaba la pizarra con `data/` en rojo junto al `.gitignore`:
+
+- **En tu Mac (VS Code):** tienes **`src/`**, **`docs/`** y **`data/`** (donde están `practica1.db`, `practica2.db` y `practica3.db` para que puedas ejecutar las consultas en local).
+- **En GitHub:** solo deben verse **`src/`** y **`docs/`**, porque `.gitignore` excluye `data/` a propósito para no subir bases de datos (`.db`) al repositorio.
+
+Así que si al abrir `https://github.com/mariasanchezrobles/PRACTICAS-SQL` ves dentro de cada práctica únicamente **`src/`** y **`docs/`**, está **100 % correcto**.
+
+----------------------------------------------------------------------
+
+[USUARIO #19] (2026-11-26T19:30:21Z)
+Me queda hacer esto ultimo del trabajo: Documento de uso de IA (.docx, .txt o .md) en el que indiquéis:
+Si habéis usado IA para revisar errores o corregir las prácticas.
+Cómo ha sido vuestra interacción con ella.
+Cómo elaborar el documento de uso de IA
+
+Si habéis usado IA: pegad el prompt de abajo en la misma sesión (o en cada una de las sesiones) donde la usasteis, y copiad su respuesta tal cual, sin editarla.
+Añadid el enlace compartido de cada conversación.
+Si no habéis usado IA: indicadlo en una línea.
+Prompt (copiadlo exactamente, incluido el código):
+
+Resume en máximo 150 palabras cómo he usado la IA en esta sesión para las prácticas SQL, basándote solo en lo que ha pasado (sin inventar ni suavizar). Devuélvelo en un único bloque de código con EXACTAMENTE estos campos:
+CODIGO: SQL-T4-4827
+MENSAJES_MIOS: (nº total de mensajes míos en esta sesión)
+PRIMER_MENSAJE: (cita literal de mis primeras 15 palabras)
+ULTIMO_MENSAJE: (cita literal de mis últimas 15 palabras antes de este prompt)
+USO: (qué te pedí y qué hiciste: revisar, corregir, escribir desde cero)
+ERRORES: (cuáles y quién los detectó, yo o tú)
+CALIDAD/PROACTIVIDAD/INDEPENDENCIA: (cada uno 1-5 con una frase justificada)            HAZMELO
+
+[ASISTENTE IA #18] (2026-11-26T19:32:03Z)
+```text
+CODIGO: SQL-T4-4827
+MENSAJES_MIOS: 19
+PRIMER_MENSAJE: Actúa como un profesor experto en SQL y como desarrollador que trabaja directamente sobre mi
+ULTIMO_MENSAJE: DENTRO DE CADA CARPETA DE PRACTICA, TENGO QUE TENER SRC Y DOCS, PERO DATA TAMBIE??
+USO: Escribir desde cero carpetas, 21 ejercicios SQL, setup_movies.sql, .gitignore y README.md; poblar bases SQLite, probar consultas y guiarte en Git/GitHub.
+ERRORES: Yo detecté incompatibilidad MySQL vs SQLite, columnas faltantes de movies, pestaña .session.sql con INSERT mezclado, rutas personales en README y respuesta usuario/contraseña ante (Y/n). Tú pediste la estructura GitHub de pizarra y que rehiciera la conexión nueva.
+CALIDAD/PROACTIVIDAD/INDEPENDENCIA: Calidad 4/5 (aportaste apuntes completos y requisitos claros, delegando todo); Proactividad 3/5 (ajustaste estructura de entrega y revisaste README, aunque pediste ejecutar todo); Independencia 1/5 (no escribiste SQL ni comandos Git propios; pediste cada paso hecho).
+```
+
+----------------------------------------------------------------------
+
+[USUARIO #20] (2026-11-26T19:32:57Z)
+Hazme esto: Me queda hacer esto ultimo del trabajo: Documento de uso de IA (.docx, .txt o .md) en el que indiquéis:
+Si habéis usado IA para revisar errores o corregir las prácticas.
+Cómo ha sido vuestra interacción con ella.
+Cómo elaborar el documento de uso de IA
+
+Si habéis usado IA: pegad el prompt de abajo en la misma sesión (o en cada una de las sesiones) donde la usasteis, y copiad su respuesta tal cual, sin editarla.
+Añadid el enlace compartido de cada conversación.
+Si no habéis usado IA: indicadlo en una línea.
+Prompt (copiadlo exactamente, incluido el código):
+
+Resume en máximo 150 palabras cómo he usado la IA en esta sesión para las prácticas SQL, basándote solo en lo que ha pasado (sin inventar ni suavizar). Devuélvelo en un único bloque de código con EXACTAMENTE estos campos:
+CODIGO: SQL-T4-4827
+MENSAJES_MIOS: (nº total de mensajes míos en esta sesión)
+PRIMER_MENSAJE: (cita literal de mis primeras 15 palabras)
+ULTIMO_MENSAJE: (cita literal de mis últimas 15 palabras antes de este prompt)
+USO: (qué te pedí y qué hiciste: revisar, corregir, escribir desde cero)
+ERRORES: (cuáles y quién los detectó, yo o tú)
+CALIDAD/PROACTIVIDAD/INDEPENDENCIA: (cada uno 1-5 con una frase justificada)            HAZMELO
+
+[ASISTENTE IA #19] (2026-11-26T19:34:17Z)
+He creado el documento completo en [USO_IA.md](file:///Users/maria_srh/practica-SQL/Entrega1/USO_IA.md) con todos los apartados que pide tu asignatura:
+
+1. **Uso de IA en las prácticas:** indica que se usó IA para crear desde cero, revisar, adaptar y comprobar las prácticas.
+2. **Cómo ha sido la interacción:** resumen real paso a paso de toda la sesión.
+3. **Respuesta literal del prompt (`CODIGO: SQL-T4-4827`):** bloque exacto con los 7 campos requeridos y verificado en 131 palabras (dentro del límite de 150).
+4. **Enlace compartido de la conversación:** incluye el hueco `[PEGA AQUÍ EL ENLACE COMPARTIDO DE ESTA CONVERSACIÓN]`. *(Como esta conversación se ejecutó en local dentro de VS Code / Antigravity, yo no tengo una URL pública de la misma; si tu interfaz tiene botón de compartir o exportar enlace, pégalo ahí, y si no lo permite, ya queda explicada la nota de sesión local).*
+
+> Si además de entregarlo en el aula virtual quieres incluir `USO_IA.md` en tu repositorio de GitHub, ejecuta:
+> ```zsh
+> cd /Users/maria_srh/practica-SQL/Entrega1
+> git add USO_IA.md
+> git commit -m "Añadir documento de uso de IA"
+> git push
+> ```
+
+----------------------------------------------------------------------
+
+[USUARIO #21] (2026-11-26T19:36:14Z)
+ponme el enlace de la conversacion
+
+[ASISTENTE IA #20] (2026-11-26T19:36:14Z)
+**No existe ningún enlace web público (`https://...`) para esta conversación**, porque se ha realizado de forma **local dentro de tu VS Code (Antigravity)** y no en una página web con enlace compartible. No debo inventarme una URL que no funcionaría al abrirla tu profesor.
+
+Los únicos identificadores reales que tiene esta sesión en tu ordenador son:
+- **ID de conversación:** `fda91bb8-faf1-4bfd-bfdc-fe1ed35bc902`
+- **Archivo local de la transcripción completa:** [transcript.jsonl](file:///Users/maria_srh/.gemini/antigravity/brain/fda91bb8-faf1-4bfd-bfdc-fe1ed35bc902/.system_generated/logs/transcript.jsonl)
+
+---
+
+### Qué te recomiendo poner en `USO_IA.md` para entregarlo
+
+1. Mira primero en los tres puntos (`...`) o en la parte superior de esta conversación por si tu versión de la extensión tiene botón de **Exportar / Compartir** (normalmente las sesiones locales no generan enlace web).
+2. Si no genera enlace web, sustituye `[PEGA AQUÍ EL ENLACE COMPARTIDO DE ESTA CONVERSACIÓN]` en [USO_IA.md](file:///Users/maria_srh/practica-SQL/Entrega1/USO_IA.md) por el ID local (`fda91bb8-faf1-4bfd-bfdc-fe1ed35bc902`) explicando que fue una **sesión local en el IDE (VS Code / Antigravity)** sin URL pública.
+3. Si quieres, también puedo extraerte automáticamente toda la conversación en un archivo legible (`.txt` o `.md`) para que puedas adjuntarlo como prueba si te lo piden. ¿Quieres que actualice [USO_IA.md](file:///Users/maria_srh/practica-SQL/Entrega1/USO_IA.md) con el ID y te exporte la conversación?
+
+----------------------------------------------------------------------
+
+[USUARIO #22] (2026-11-26T19:37:32Z)
+si hazlo, actualizalo y luego vuelve a ponerme el codigo para subirlo a github y borrar el que acabo de subir de antes de USO_IA
