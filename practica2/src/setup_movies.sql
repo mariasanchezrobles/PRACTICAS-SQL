@@ -1,25 +1,4 @@
--- ============================================================================
--- SCRIPT DE CONFIGURACIÓN INICIAL: TABLA "movies" (PARA PRÁCTICAS 2 Y 3)
--- ============================================================================
---
--- ¿PARA QUÉ SIRVE ESTE ARCHIVO?
--- En las Prácticas 2 y 3 todas las consultas trabajan sobre la tabla "movies".
--- Como tu entorno actual de VS Code (SQLTools + SQLite) solo tiene la tabla
--- "ParaiZooHuesped" de la Práctica 1, este script crea desde cero la tabla
--- "movies" con todas las columnas utilizadas en los apuntes y ejercicios, e
--- inserta un conjunto completo de películas de prueba para que puedas
--- ejecutar y comprobar TODAS las consultas de las Prácticas 2 y 3.
---
--- ORDEN DE EJECUCIÓN:
--- 1. Ejecuta este archivo (setup_movies.sql) ANTES de empezar la Práctica 2.
--- 2. Después ya podrás ejecutar cualquier ejercicio de practica2/ y practica3/.
---
--- NOTA SI EN CLASE TE DAN UN ARCHIVO .db O .sql PROPIO DE "movies":
--- Si más adelante conectas una base de datos real de la asignatura que ya
--- contenga la tabla "movies", NO ejecutes este script sobre ella (porque
--- DROP TABLE borraría esa tabla). Comprueba antes los nombres exactos de sus
--- columnas ejecutando: PRAGMA table_info(movies);
--- ============================================================================
+-- Script para crear y poblar la tabla movies con 30 películas de prueba.
 
 DROP TABLE IF EXISTS movies;
 
