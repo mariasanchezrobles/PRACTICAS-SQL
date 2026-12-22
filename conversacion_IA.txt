@@ -992,3 +992,27 @@ git push
 
 [USUARIO #24] (2026-11-26T19:51:55Z)
 ademas, quiero que el md de uso de la ia, me lo dividas en 3, uno para cada practica (1, 2, 3) respondiendo a este prompt. De esos 3 md, metas cada uno en su correspondiente carpeta de docs de cada practica. cuando lo hagas, dame el codigo para subirlo a github
+
+
+======================================================================
+SESION ADICIONAL DE IA — PRACTICAS 4 Y 6 (Antigravity)
+ID de conversacion: ca88fbe8-a419-4883-9363-c9a45aaa5c86
+Fecha: 2026-12-22
+======================================================================
+
+[USUARIO #1] (2026-12-22T11:14:29+01:00)
+quiero subir a mi repositorio de gtihub las siguientes practicas 4 y 6, con la misma estrucyura que las practicas que ya estan en el repositorio 1, 2, y 3. quiero que esten las mismas carpetas estructuras con el mismo contenido, pero adaptado a los ejercicios que aparecen elas practicas 4 y 6. que me desarrolles lo ejercicios y que a la vez, luego me actualices el readme. Repositorio de git público con el código SQL de las tres prácticas, bien estructurado (una carpeta o archivo por práctica y un README breve). Entregad solo la URL.
+Documento de uso de IA (.docx, .txt o .md) en el que indiquéis:
+Si habéis usado IA para revisar errores o corregir las prácticas.
+Cómo ha sido vuestra interacción con ella. Prompt (copiadlo exactamente, incluido el código):
+[Prompt de auditoria CODIGO: SQL-T4-4827]
+ya hay un documento de uso de ia, actualizamelo con esta nueva parte añadiendo la practica 4 y 6. te adjunto el enlace a mi repositorio de github: https://github.com/mariasanchezrobles/PRACTICAS-SQL.git
+[Adjuntos: diapositivas de Tema 4 | Práctica SQL (3 ejercicios sobre movies) y PDF "Práctica 6. Batería de 20 ejercicios de SQL" (5 páginas)]
+
+[ASISTENTE IA #1] (2026-12-22)
+- Descargó y revisó la estructura del repositorio público https://github.com/mariasanchezrobles/PRACTICAS-SQL.
+- Creó practica4/src/ (setup_movies.sql + 1.sql .. 3.sql) y practica4/docs/USO_IA.md replicando el formato de practica1, practica2 y practica3.
+- Creó practica6/src/ (1.sql .. 20.sql, con comentarios explicativos de los 4 errores únicamente en 20.sql porque el enunciado lo pide expresamente) y practica6/docs/USO_IA.md.
+- Actualizó README.md incluyendo las prácticas 1, 2, 3, 4 y 6, el orden de ejecución y la tabla resumen de conceptos.
+- Añadió este registro de sesión a conversacion_IA.txt.
+- No se pudieron ejecutar las consultas en SQLite ni hacer push a GitHub en este entorno por no estar instalados git, gh ni sqlite3, ni existir localmente las bases de datos world, crash y moviebig.
